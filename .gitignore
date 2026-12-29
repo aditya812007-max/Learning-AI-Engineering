@@ -12,8 +12,9 @@ week3/project_info__1.md
 .kilo/skills/jupyter-notebook/references/tutorial-patterns.md
 .kilo/skills/jupyter-notebook/assets/experiment-template.ipynb
 .vscode/settings.json
-.gitignore
 week5/day24/.python-version
 week5/day24/.venv/
 week5/day24/notes.markdown
-.vscode/settings.json
+week5/day24/__pycache__/multi_agent.cpython-314.pyc
+week5/day24/__pycache__/single_agent.cpython-314.pyc
+week5/day24/__pycache__/tools.cpython-314.pyc
