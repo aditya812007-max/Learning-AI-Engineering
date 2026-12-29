@@ -1,0 +1,13 @@
+[project]
+name = "day24"
+version = "0.1.0"
+description = "Single-agent vs multi-agent comparison using Groq, Tavily search, and a calculator."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "groq",
+    "requests",
+]
+
+[project.scripts]
+day24 = "main:main"
