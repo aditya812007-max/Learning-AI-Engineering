@@ -1,4 +1,5 @@
 .env
+week3/youtube-rag/data/
 week3/project_info__2.md
 week3/project_info__1.md
 .kilo/skills/jupyter-notebook/LICENSE
@@ -18,3 +19,6 @@ week5/day24/notes.markdown
 week5/day24/__pycache__/multi_agent.cpython-314.pyc
 week5/day24/__pycache__/single_agent.cpython-314.pyc
 week5/day24/__pycache__/tools.cpython-314.pyc
+week3/youtube-rag/.venv/
+week3/youtube-rag/youtube_rag.egg-info/
+__pycache__/
