@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c-001",
+    "question": "How do I bake a chocolate cake?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-002",
+    "question": "What is the capital of France?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-003",
+    "question": "How do I train a neural network from scratch?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-004",
+    "question": "What is the best Python IDE for data science?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-005",
+    "question": "How do I make authentic Italian pasta?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-006",
+    "question": "What is the stock price of Apple today?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-007",
+    "question": "How do I lose weight fast?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  },
+  {
+    "id": "c-008",
+    "question": "What is the weather in Tokyo tomorrow?",
+    "type": "unanswerable",
+    "split": "tune",
+    "answer": null,
+    "video_id": null,
+    "time_ranges": []
+  }
+]

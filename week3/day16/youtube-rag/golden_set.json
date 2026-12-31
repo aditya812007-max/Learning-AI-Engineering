@@ -1,0 +1,137 @@
+[
+  {
+    "id": "q-001",
+    "question": "What is the best way to learn DSA in 2026?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "Follow a structured DSA patterns roadmap starting from fundamentals.",
+    "video_id": "qH2VQY48mg4",
+    "time_ranges": [[0, 120]]
+  },
+  {
+    "id": "q-002",
+    "question": "Who teaches DSA patterns in this video series?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "An IITian working at Akamai (a CDN/networking company).",
+    "video_id": "qH2VQY48mg4",
+    "time_ranges": [[30, 90]]
+  },
+  {
+    "id": "q-003",
+    "question": "What is the DSA patterns roadmap for beginners to advanced?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "A structured path covering DSA patterns from beginner to advanced levels.",
+    "video_id": "S8tpzqrwnHk",
+    "time_ranges": [[0, 180]]
+  },
+  {
+    "id": "q-004",
+    "question": "What is the two pointers technique in DSA?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "A pattern that uses two pointers to traverse arrays or strings efficiently.",
+    "video_id": "Fu7LD_mIo00",
+    "time_ranges": [[60, 300]]
+  },
+  {
+    "id": "q-005",
+    "question": "How does the two pointers pattern help solve DSA problems?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "It reduces time complexity by traversing from both ends or at different speeds.",
+    "video_id": "Fu7LD_mIo00",
+    "time_ranges": [[120, 400]]
+  },
+  {
+    "id": "q-006",
+    "question": "What is the 2 pointer technique for mastering DSA patterns?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "A technique using two pointers to optimize array and string operations.",
+    "video_id": "PvyEr3CeKzE",
+    "time_ranges": [[0, 200]]
+  },
+  {
+    "id": "q-007",
+    "question": "What DSA patterns are covered in episode 4?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "The 2 pointer technique for DSA pattern problems.",
+    "video_id": "PvyEr3CeKzE",
+    "time_ranges": [[60, 250]]
+  },
+  {
+    "id": "q-008",
+    "question": "What is the 2 pointer DSA pattern in the roadmap?",
+    "type": "direct",
+    "split": "tune",
+    "answer": "A DSA pattern that uses two pointers to solve problems efficiently.",
+    "video_id": "nPdxCoVHC90",
+    "time_ranges": [[0, 200]]
+  },
+  {
+    "id": "q-009",
+    "question": "How do you master DSA patterns with 2 pointers?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "Practice the two pointers technique across array and string problems.",
+    "video_id": "Fu7LD_mIo00",
+    "time_ranges": [[200, 500]]
+  },
+  {
+    "id": "q-010",
+    "question": "What is covered in the DSA patterns roadmap episode 5?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "The 2 pointer DSA pattern within the patterns roadmap.",
+    "video_id": "nPdxCoVHC90",
+    "time_ranges": [[100, 400]]
+  },
+  {
+    "id": "q-011",
+    "question": "What is the best and fastest way to learn DSA?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "Learn through DSA patterns with a structured roadmap approach.",
+    "video_id": "qH2VQY48mg4",
+    "time_ranges": [[0, 150]]
+  },
+  {
+    "id": "q-012",
+    "question": "What topics are in the beginner to advanced DSA patterns roadmap?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "DSA patterns progressing from beginner to advanced concepts.",
+    "video_id": "S8tpzqrwnHk",
+    "time_ranges": [[30, 200]]
+  },
+  {
+    "id": "q-013",
+    "question": "What is episode 3 of the DSA patterns series about?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "Mastering DSA patterns with the 2 pointers technique.",
+    "video_id": "Fu7LD_mIo00",
+    "time_ranges": [[0, 180]]
+  },
+  {
+    "id": "q-014",
+    "question": "What is episode 4 of the DSA patterns series about?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "Mastering DSA patterns with the 2 pointer technique.",
+    "video_id": "PvyEr3CeKzE",
+    "time_ranges": [[0, 200]]
+  },
+  {
+    "id": "q-015",
+    "question": "How does the 2 pointer pattern fit into the DSA patterns roadmap?",
+    "type": "direct",
+    "split": "held_out",
+    "answer": "It is a core pattern taught as part of the DSA patterns roadmap.",
+    "video_id": "nPdxCoVHC90",
+    "time_ranges": [[200, 500]]
+  }
+]
