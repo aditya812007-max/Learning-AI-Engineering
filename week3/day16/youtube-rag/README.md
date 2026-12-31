@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/976cb975-c905-4b8a-8d1e-66f032dabda1
+
+
+
 # YouTube RAG — DSA Lecture Search
 
 A portfolio RAG system that answers concept questions about DSA lecture videos
